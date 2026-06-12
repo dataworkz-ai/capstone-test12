@@ -1,0 +1,45 @@
+application {
+  config {
+    baseName capstone_test12
+    applicationType monolith
+    packageName com.dw.agentapp
+    authenticationType no
+    databaseType sql
+    prodDatabaseType postgresql
+    devDatabaseType h2Disk
+    clientFramework none
+    cacheProvider no
+    enableHibernateCache false
+    enableSwaggerCodegen false
+    languages [en]
+    skipClient true
+    skipUserManagement true
+    buildTool gradle
+  }
+  entities *
+}
+dto * with mapstruct
+service * with serviceClass
+paginate * with pagination
+
+entity AcctFedBkupWthld13624(acct_fed_bkup_wthld_13624) {
+  @id acctId Long
+  @id fedBkupWthldCd String
+  acctPartKey Long
+  crePgmNa String
+  creUidCd String
+  isoCtryCd String
+  lgclDelDa Instant
+  revsnPgmNa String
+  revsnUidCd String
+  revsnUt Instant
+}
+
+entity FedBkupWthldCtry13622(fed_bkup_wthld_ctry_13622) {
+  @id fedBkupWthldCd String
+  @id isoCtryCd String
+}
+
+relationship ManyToOne {
+  AcctFedBkupWthld13624{fedBkupWthldCtry13622} to FedBkupWthldCtry13622{acctFedBkupWthld13624s}
+}

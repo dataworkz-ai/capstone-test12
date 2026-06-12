@@ -1,0 +1,37 @@
+{
+  "annotations": {
+    "changelogDate": "20260612044956"
+  },
+  "applications": ["capstone_test12"],
+  "dto": "mapstruct",
+  "entityTableName": "fed_bkup_wthld_ctry_13622",
+  "fields": [
+    {
+      "fieldName": "fedBkupWthldCd",
+      "fieldType": "String",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "isoCtryCd",
+      "fieldType": "String",
+      "options": {
+        "id": true
+      }
+    }
+  ],
+  "name": "FedBkupWthldCtry13622",
+  "pagination": "pagination",
+  "relationships": [
+    {
+      "otherEntityField": "acctId",
+      "otherEntityName": "acctFedBkupWthld13624",
+      "otherEntityRelationshipName": "fedBkupWthldCtry13622",
+      "relationshipName": "acctFedBkupWthld13624s",
+      "relationshipSide": "right",
+      "relationshipType": "one-to-many"
+    }
+  ],
+  "service": "serviceClass"
+}

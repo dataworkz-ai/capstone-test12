@@ -1,0 +1,60 @@
+{
+  "annotations": {
+    "changelogDate": "20260614082928"
+  },
+  "applications": ["capstone_test12"],
+  "dto": "mapstruct",
+  "entityTableName": "acct_fed_bkup_wthld_13624",
+  "fields": [
+    {
+      "fieldName": "acctId",
+      "fieldType": "Long",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "fedBkupWthldCd",
+      "fieldType": "String",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "acctPartKey",
+      "fieldType": "Long"
+    },
+    {
+      "fieldName": "crePgmNa",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "creUidCd",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "isoCtryCd",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "lgclDelDa",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "revsnPgmNa",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "revsnUidCd",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "revsnUt",
+      "fieldType": "Instant"
+    }
+  ],
+  "name": "AcctFedBkupWthld13624",
+  "pagination": "pagination",
+  "relationships": [],
+  "service": "serviceClass"
+}

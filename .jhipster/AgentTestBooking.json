@@ -1,0 +1,45 @@
+{
+  "annotations": {
+    "changelogDate": "20260614104411"
+  },
+  "applications": ["capstone_test12"],
+  "dto": "mapstruct",
+  "entityTableName": "agent_test_booking",
+  "fields": [
+    {
+      "fieldName": "bookingId",
+      "fieldType": "Long",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "bookingDtl",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "bookingtype",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "createdAt",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "createdBy",
+      "fieldType": "String"
+    }
+  ],
+  "name": "AgentTestBooking",
+  "pagination": "pagination",
+  "relationships": [
+    {
+      "otherEntityName": "agentTestUserReferral",
+      "otherEntityRelationshipName": "agentTestBookings",
+      "relationshipName": "referrer",
+      "relationshipSide": "left",
+      "relationshipType": "many-to-one"
+    }
+  ],
+  "service": "serviceClass"
+}

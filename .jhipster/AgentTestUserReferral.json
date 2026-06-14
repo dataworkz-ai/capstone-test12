@@ -1,0 +1,56 @@
+{
+  "annotations": {
+    "changelogDate": "20260614104611"
+  },
+  "applications": ["capstone_test12"],
+  "dto": "mapstruct",
+  "entityTableName": "agent_test_user_referral",
+  "fields": [
+    {
+      "fieldName": "referrerId",
+      "fieldType": "Long",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "createdAt",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "createdBy",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "expiresAt",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "isActive",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "referralCode",
+      "fieldType": "String"
+    }
+  ],
+  "name": "AgentTestUserReferral",
+  "pagination": "pagination",
+  "relationships": [
+    {
+      "otherEntityName": "agentTestUser",
+      "otherEntityRelationshipName": "agentTestUserReferrals",
+      "relationshipName": "user",
+      "relationshipSide": "left",
+      "relationshipType": "many-to-one"
+    },
+    {
+      "otherEntityName": "agentTestBooking",
+      "otherEntityRelationshipName": "referrer",
+      "relationshipName": "agentTestBookings",
+      "relationshipSide": "right",
+      "relationshipType": "one-to-many"
+    }
+  ],
+  "service": "serviceClass"
+}

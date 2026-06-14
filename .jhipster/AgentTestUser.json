@@ -1,0 +1,62 @@
+{
+  "annotations": {
+    "changelogDate": "20260614104511"
+  },
+  "applications": ["capstone_test12"],
+  "dto": "mapstruct",
+  "entityTableName": "agent_test_user",
+  "fields": [
+    {
+      "fieldName": "id",
+      "fieldType": "Long",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "email",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "firstName",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "lastName",
+      "fieldType": "String"
+    }
+  ],
+  "name": "AgentTestUser",
+  "pagination": "pagination",
+  "relationships": [
+    {
+      "otherEntityName": "agentTestAccount",
+      "otherEntityRelationshipName": "agentTestUsers",
+      "relationshipName": "account",
+      "relationshipSide": "left",
+      "relationshipType": "many-to-one"
+    },
+    {
+      "otherEntityName": "agentTestAddress",
+      "otherEntityRelationshipName": "billingAgentTestUsers",
+      "relationshipName": "billingAddress",
+      "relationshipSide": "left",
+      "relationshipType": "many-to-one"
+    },
+    {
+      "otherEntityName": "agentTestAddress",
+      "otherEntityRelationshipName": "agentTestUsers",
+      "relationshipName": "shippingAddress",
+      "relationshipSide": "left",
+      "relationshipType": "many-to-one"
+    },
+    {
+      "otherEntityName": "agentTestUserReferral",
+      "otherEntityRelationshipName": "user",
+      "relationshipName": "agentTestUserReferrals",
+      "relationshipSide": "right",
+      "relationshipType": "one-to-many"
+    }
+  ],
+  "service": "serviceClass"
+}

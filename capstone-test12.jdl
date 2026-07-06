@@ -1,0 +1,70 @@
+application {
+  config {
+    baseName capstone_test12
+    applicationType monolith
+    packageName com.dw.agentapp
+    authenticationType no
+    databaseType sql
+    prodDatabaseType postgresql
+    devDatabaseType h2Disk
+    clientFramework none
+    cacheProvider no
+    enableHibernateCache false
+    enableSwaggerCodegen false
+    languages [en]
+    skipClient true
+    skipUserManagement true
+    buildTool gradle
+  }
+  entities *
+}
+dto * with mapstruct
+service * with serviceClass
+paginate * with pagination
+
+entity AgentTestAccount(agent_test_account) {
+  @id id Long
+  domain String
+  organization String
+}
+
+entity AgentTestAddress(agent_test_address) {
+  @id id Long
+  city String
+  country String
+  line1 String
+  line2 String
+  state String
+  zip String
+}
+
+entity AgentTestBooking(agent_test_booking) {
+  bookingId Long
+  bookingdtl String
+  bookingtype String
+  createdat Instant
+  createdby String
+}
+
+entity AgentTestUser(agent_test_user) {
+  @id id Long
+  email String
+  firstname String
+  lastname String
+}
+
+entity AgentTestUserReferral(agent_test_user_referral) {
+  @id referrerid Long
+  createdat Instant
+  createdby String
+  expiresat Instant
+  isactive String
+  referralcode String
+}
+
+relationship ManyToOne {
+  AgentTestBooking{referrer} to AgentTestUserReferral{agentTestBookings}
+  AgentTestUser{account} to AgentTestAccount{agentTestUsers}
+  AgentTestUser{billingAddress} to AgentTestAddress{billingAgentTestUsers}
+  AgentTestUser{shippingAddress} to AgentTestAddress{agentTestUsers}
+}

@@ -1,0 +1,60 @@
+{
+  "annotations": {
+    "changelogDate": "20260706161954"
+  },
+  "applications": ["capstone_test12"],
+  "dto": "mapstruct",
+  "entityTableName": "agent_test_address",
+  "fields": [
+    {
+      "fieldName": "id",
+      "fieldType": "Long",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "city",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "country",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "line1",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "line2",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "state",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "zip",
+      "fieldType": "String"
+    }
+  ],
+  "name": "AgentTestAddress",
+  "pagination": "pagination",
+  "relationships": [
+    {
+      "otherEntityName": "agentTestUser",
+      "otherEntityRelationshipName": "billingAddress",
+      "relationshipName": "billingAgentTestUsers",
+      "relationshipSide": "right",
+      "relationshipType": "one-to-many"
+    },
+    {
+      "otherEntityName": "agentTestUser",
+      "otherEntityRelationshipName": "shippingAddress",
+      "relationshipName": "agentTestUsers",
+      "relationshipSide": "right",
+      "relationshipType": "one-to-many"
+    }
+  ],
+  "service": "serviceClass"
+}

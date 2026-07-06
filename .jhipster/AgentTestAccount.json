@@ -1,0 +1,37 @@
+{
+  "annotations": {
+    "changelogDate": "20260706161854"
+  },
+  "applications": ["capstone_test12"],
+  "dto": "mapstruct",
+  "entityTableName": "agent_test_account",
+  "fields": [
+    {
+      "fieldName": "id",
+      "fieldType": "Long",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "domain",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "organization",
+      "fieldType": "String"
+    }
+  ],
+  "name": "AgentTestAccount",
+  "pagination": "pagination",
+  "relationships": [
+    {
+      "otherEntityName": "agentTestUser",
+      "otherEntityRelationshipName": "account",
+      "relationshipName": "agentTestUsers",
+      "relationshipSide": "right",
+      "relationshipType": "one-to-many"
+    }
+  ],
+  "service": "serviceClass"
+}

@@ -1,0 +1,53 @@
+{
+  "annotations": {
+    "changelogDate": "20260707115304"
+  },
+  "applications": ["capstone_test12"],
+  "dto": "mapstruct",
+  "entityTableName": "poa_specl_instr",
+  "fields": [
+    {
+      "fieldName": "acctId",
+      "fieldType": "Long",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "ownConId",
+      "fieldType": "Long",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "poaConId",
+      "fieldType": "Long",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "roleCd",
+      "fieldType": "String",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "speclInstrSerNo",
+      "fieldType": "Long",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "speclInstrTxt",
+      "fieldType": "String"
+    }
+  ],
+  "name": "PoaSpeclInstr",
+  "pagination": "pagination",
+  "relationships": [],
+  "service": "serviceClass"
+}

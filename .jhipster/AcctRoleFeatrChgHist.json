@@ -1,0 +1,54 @@
+{
+  "annotations": {
+    "changelogDate": "20260709122530"
+  },
+  "applications": ["capstone_test12"],
+  "dto": "mapstruct",
+  "entityTableName": "acct_role_featr_chg_hist",
+  "fields": [
+    {
+      "fieldName": "acctId",
+      "fieldType": "Long",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "roleConId",
+      "fieldType": "Long",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "acctRoleCd",
+      "fieldType": "String",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "chgSerNo",
+      "fieldType": "Long",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "ownConId",
+      "fieldType": "Long"
+    },
+    {
+      "fieldName": "acctRoleFeatrChgrsnCd",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "acctFeatrChgDocDa",
+      "fieldType": "Instant"
+    }
+  ],
+  "name": "AcctRoleFeatrChgHist",
+  "pagination": "pagination",
+  "relationships": [],
+  "service": "serviceClass"
+}

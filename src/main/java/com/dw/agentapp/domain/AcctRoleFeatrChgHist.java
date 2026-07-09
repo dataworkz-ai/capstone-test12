@@ -1,0 +1,179 @@
+package com.dw.agentapp.domain;
+
+import jakarta.persistence.*;
+import java.io.Serializable;
+import java.time.Instant;
+import java.util.Objects;
+
+/**
+ * A AcctRoleFeatrChgHist.
+ */
+@Entity
+@Table(name = "acct_role_featr_chg_hist")
+public class AcctRoleFeatrChgHist implements Serializable {
+
+    private static final long serialVersionUID = 1L;
+
+    @EmbeddedId
+    AcctRoleFeatrChgHistId id;
+
+    @Column(name = "acct_id", insertable = false, updatable = false)
+    private Long acctId;
+
+    @Column(name = "role_con_id", insertable = false, updatable = false)
+    private Long roleConId;
+
+    @Column(name = "acct_role_cd", insertable = false, updatable = false)
+    private String acctRoleCd;
+
+    @Column(name = "chg_ser_no", insertable = false, updatable = false)
+    private Long chgSerNo;
+
+    @Column(name = "own_con_id")
+    private Long ownConId;
+
+    @Column(name = "acct_role_featr_chgrsn_cd")
+    private String acctRoleFeatrChgrsnCd;
+
+    @Column(name = "acct_featr_chg_doc_da")
+    private Instant acctFeatrChgDocDa;
+
+    // dw-needle-entity-add-field - dw will add fields here
+    public AcctRoleFeatrChgHistId getId() {
+        return id;
+    }
+
+    public void setId(AcctRoleFeatrChgHistId id) {
+        this.id = id;
+    }
+
+    public AcctRoleFeatrChgHist id(AcctRoleFeatrChgHistId id) {
+        this.id = id;
+        return this;
+    }
+
+    public Long getAcctId() {
+        return this.acctId;
+    }
+
+    public AcctRoleFeatrChgHist acctId(Long acctId) {
+        this.acctId = acctId;
+        return this;
+    }
+
+    public void setAcctId(Long acctId) {
+        this.acctId = acctId;
+    }
+
+    public Long getRoleConId() {
+        return this.roleConId;
+    }
+
+    public AcctRoleFeatrChgHist roleConId(Long roleConId) {
+        this.roleConId = roleConId;
+        return this;
+    }
+
+    public void setRoleConId(Long roleConId) {
+        this.roleConId = roleConId;
+    }
+
+    public String getAcctRoleCd() {
+        return this.acctRoleCd;
+    }
+
+    public AcctRoleFeatrChgHist acctRoleCd(String acctRoleCd) {
+        this.acctRoleCd = acctRoleCd;
+        return this;
+    }
+
+    public void setAcctRoleCd(String acctRoleCd) {
+        this.acctRoleCd = acctRoleCd;
+    }
+
+    public Long getChgSerNo() {
+        return this.chgSerNo;
+    }
+
+    public AcctRoleFeatrChgHist chgSerNo(Long chgSerNo) {
+        this.chgSerNo = chgSerNo;
+        return this;
+    }
+
+    public void setChgSerNo(Long chgSerNo) {
+        this.chgSerNo = chgSerNo;
+    }
+
+    public Long getOwnConId() {
+        return this.ownConId;
+    }
+
+    public AcctRoleFeatrChgHist ownConId(Long ownConId) {
+        this.ownConId = ownConId;
+        return this;
+    }
+
+    public void setOwnConId(Long ownConId) {
+        this.ownConId = ownConId;
+    }
+
+    public String getAcctRoleFeatrChgrsnCd() {
+        return this.acctRoleFeatrChgrsnCd;
+    }
+
+    public AcctRoleFeatrChgHist acctRoleFeatrChgrsnCd(String acctRoleFeatrChgrsnCd) {
+        this.acctRoleFeatrChgrsnCd = acctRoleFeatrChgrsnCd;
+        return this;
+    }
+
+    public void setAcctRoleFeatrChgrsnCd(String acctRoleFeatrChgrsnCd) {
+        this.acctRoleFeatrChgrsnCd = acctRoleFeatrChgrsnCd;
+    }
+
+    public Instant getAcctFeatrChgDocDa() {
+        return this.acctFeatrChgDocDa;
+    }
+
+    public AcctRoleFeatrChgHist acctFeatrChgDocDa(Instant acctFeatrChgDocDa) {
+        this.acctFeatrChgDocDa = acctFeatrChgDocDa;
+        return this;
+    }
+
+    public void setAcctFeatrChgDocDa(Instant acctFeatrChgDocDa) {
+        this.acctFeatrChgDocDa = acctFeatrChgDocDa;
+    }
+
+    // dw-needle-entity-add-getters-setters - dw will add getters and setters here
+
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) {
+            return true;
+        }
+        if (!(o instanceof AcctRoleFeatrChgHist)) {
+            return false;
+        }
+        return id != null && id.equals(((AcctRoleFeatrChgHist) o).id);
+    }
+
+    @Override
+    public int hashCode() {
+        // see https://vladmihalcea.com/how-to-implement-equals-and-hashcode-using-the-jpa-entity-identifier/
+        return Objects.hashCode(id);
+    }
+
+    // prettier-ignore
+    @Override
+    public String toString() {
+        return "AcctRoleFeatrChgHist{" +
+            "id=" + getId() +
+            ", acctId=" + getAcctId() +
+            ", roleConId=" + getRoleConId() +
+            ", acctRoleCd='" + getAcctRoleCd() + "'" +
+            ", chgSerNo=" + getChgSerNo() +
+            ", ownConId=" + getOwnConId() +
+            ", acctRoleFeatrChgrsnCd='" + getAcctRoleFeatrChgrsnCd() + "'" +
+            ", acctFeatrChgDocDa='" + getAcctFeatrChgDocDa() + "'" +
+            "}";
+    }
+}

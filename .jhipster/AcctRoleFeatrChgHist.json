@@ -1,0 +1,78 @@
+{
+  "annotations": {
+    "changelogDate": "20260715065852"
+  },
+  "applications": ["capstone_test12"],
+  "dto": "mapstruct",
+  "entityTableName": "acct_role_featr_chg_hist",
+  "fields": [
+    {
+      "fieldName": "acctId",
+      "fieldType": "Long",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "roleConId",
+      "fieldType": "Long",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "acctRoleCd",
+      "fieldType": "String",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "chgSerNo",
+      "fieldType": "Long",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "acctRoleFeatrChgrsnCd",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "acctFeatrChgDocDa",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "ownConId",
+      "fieldType": "Long"
+    },
+    {
+      "fieldName": "creTs",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "crePgmNa",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "creUidCd",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "revsnTs",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "revsnPgmNa",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "revsnUidCd",
+      "fieldType": "String"
+    }
+  ],
+  "name": "AcctRoleFeatrChgHist",
+  "pagination": "pagination",
+  "relationships": [],
+  "service": "serviceClass"
+}

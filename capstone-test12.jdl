@@ -1,0 +1,71 @@
+application {
+  config {
+    baseName capstone_test12
+    applicationType monolith
+    packageName com.dw.agentapp
+    authenticationType no
+    databaseType sql
+    prodDatabaseType oracle
+    devDatabaseType h2Disk
+    clientFramework none
+    cacheProvider no
+    enableHibernateCache false
+    enableSwaggerCodegen false
+    languages [en]
+    skipClient true
+    skipUserManagement true
+    buildTool gradle
+  }
+  entities *
+}
+dto * with mapstruct
+service * with serviceClass
+paginate * with pagination
+
+entity AcctRoleFeatrChgHist(acct_role_featr_chg_hist) {
+  @id acctId Long
+  @id roleConId Long
+  @id acctRoleCd String
+  @id chgSerNo Long
+  acctRoleFeatrChgrsnCd String
+  acctFeatrChgDocDa Instant
+  ownConId Long
+  creTs Instant
+  crePgmNa String
+  creUidCd String
+  revsnTs Instant
+  revsnPgmNa String
+  revsnUidCd String
+}
+
+entity AcctRolePoa(acct_role_poa) {
+  @id acctId Long
+  @id ownConId Long
+  @id poaConId Long
+  @id roleCd String
+  poaTyCd String
+  speclInstrInd String
+  springingPoaTrgrEvtCd String
+  springingPoaTrgrOthEvtTxt String
+  creTs Instant
+  crePgmNa String
+  creUidCd String
+  revsnTs Instant
+  revsnPgmNa String
+  revsnUidCd String
+}
+
+entity PoaSpeclInstr(poa_specl_instr) {
+  @id acctId Long
+  @id ownConId Long
+  @id poaConId Long
+  @id roleCd String
+  @id speclInstrSerNo Long
+  speclInstrTxt String
+  creTs Instant
+  crePgmNa String
+  creUidCd String
+  revsnTs Instant
+  revsnPgmNa String
+  revsnUidCd String
+}

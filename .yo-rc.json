@@ -1,0 +1,29 @@
+{
+  "generator-jhipster": {
+    "applicationType": "monolith",
+    "authenticationType": "no",
+    "baseName": "capstone_test12",
+    "blueprints": [
+      {
+        "name": "generator-jhipster-composite-key-server",
+        "version": "7.0.0"
+      }
+    ],
+    "buildTool": "gradle",
+    "cacheProvider": "no",
+    "clientFramework": "none",
+    "databaseType": "sql",
+    "devDatabaseType": "h2Disk",
+    "enableHibernateCache": false,
+    "enableSwaggerCodegen": false,
+    "entities": ["AcctRoleFeatrChgHist", "AcctRolePoa", "PoaSpeclInstr"],
+    "jhipsterVersion": "8.11.0",
+    "languages": ["en"],
+    "lastLiquibaseTimestamp": 1786717694000,
+    "nativeLanguage": "en",
+    "packageName": "com.dw.agentapp",
+    "prodDatabaseType": "postgresql",
+    "skipClient": true,
+    "skipUserManagement": true
+  }
+}

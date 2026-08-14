@@ -1,0 +1,82 @@
+{
+  "annotations": {
+    "changelogDate": "20260814142714"
+  },
+  "applications": ["capstone_test12"],
+  "dto": "mapstruct",
+  "entityTableName": "acct_role_poa",
+  "fields": [
+    {
+      "fieldName": "acctId",
+      "fieldType": "Long",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "ownConId",
+      "fieldType": "Long",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "poaConId",
+      "fieldType": "Long",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "roleCd",
+      "fieldType": "String",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "poaTyCd",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "speclInstrInd",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "springingPoaTrgrEvtCd",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "springingPoaTrgrOthEvtTxt",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "creTs",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "crePgmNa",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "creUidCd",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "revsnTs",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "revsnPgmNa",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "revsnUidCd",
+      "fieldType": "String"
+    }
+  ],
+  "name": "AcctRolePoa",
+  "pagination": "pagination",
+  "relationships": [],
+  "service": "serviceClass"
+}
